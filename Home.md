@@ -1,4 +1,4 @@
-Welcome to the yubikey-personalization wiki!
+Welcome to the wiki!
 
 ## About
 This is a community fork of the Yubikey Personalization package. This fork is to add support for 3rd party devices as the original [yubikey-personalization](https://github.com/Yubico/yubikey-personalization) library has hard coded USB vendor ID which will only work with YubiKey USB devices.
