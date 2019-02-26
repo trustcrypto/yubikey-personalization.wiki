@@ -58,6 +58,7 @@ $ brew install ykpers
 ```
 $ git clone https://github.com/trustcrypto/yubikey-personalization.git
 $ cd yubikey-personalization
+$ ./configure
 $ autoreconf --install
 $ make -f ykpers4mac.mk ykpers4mac CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=ykpers VERSION=1.19.1
 ```
