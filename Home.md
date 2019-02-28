@@ -36,6 +36,7 @@ Follow the guide [here](https://github.com/keepassxreboot/keepassxc/wiki/Set-up-
 $ git clone https://github.com/trustcrypto/yubikey-personalization.git
 $ cd yubikey-personalization/
 $ autoreconf --install
+$ ./configure
 ```
 **To build 64 bit**
 ```
