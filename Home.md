@@ -39,11 +39,11 @@ $ autoreconf --install
 ```
 **To build 64 bit**
 ```
-$ make -f ykpers4win.mk ykpers4win ARCH=64 HOST=x86_64-w64-mingw32 CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=ykpers VERSION=1.19.1
+$ make -f okpers4win.mk okpers4win ARCH=64 HOST=x86_64-w64-mingw32 CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=okpers VERSION=1.19.4
 ```
 **To build 32 bit**
 ```
-$ make -f ykpers4win.mk ykpers4win ARCH=32 HOST=i686-w64-mingw32 CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=ykpers VERSION=1.19.1
+$ make -f okpers4win.mk okpers4win ARCH=32 HOST=i686-w64-mingw32 CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=okpers VERSION=1.19.4
 ```
 
 Executables will be found in \yubikey-personalization\tmp\root\bin
@@ -58,7 +58,7 @@ $ brew install ykpers
 ```
 $ git clone https://github.com/trustcrypto/yubikey-personalization.git
 $ cd yubikey-personalization
-$ ./configure
 $ autoreconf --install
-$ make -f ykpers4mac.mk ykpers4mac CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=ykpers VERSION=1.19.1
+$ ./configure
+$ make -f okpers4mac.mk okpers4mac CHECK=check LIBYUBIKEYVERSION=1.13 LIBJSONVERSION=0.11 PROJECT=yubikey-personalization PACKAGE=okpers VERSION=1.19.4
 ```
